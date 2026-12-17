@@ -1,0 +1,17 @@
+# no-mistakes gate config for this project. Gate-control fields (agent,
+# disable_project_settings, no_ci) are read ONLY from origin/master, never from the
+# pushed branch.
+# One agent runs every pipeline step (review, fixes, tests, docs, lint, PR): pi, on
+# the Ollama Cloud DeepSeek model the machine sets in ~/.no-mistakes/config.yaml, the
+# same as the workbench's own gate.
+agent: pi
+# The gate agent loads no AGENTS.md or CLAUDE.md from this repository, so no
+# instruction file a branch adds can steer the agent validating it. With this set,
+# no-mistakes runs pi with --no-context-files and refuses any agent it cannot
+# neutralize: OpenCode is refused, and omp fails on Windows (the workbench's
+# __memory/pipeline-agent-options.md).
+disable_project_settings: true
+# no_ci: true holds only while this project has no CI workflows (a PR is then ready
+# when mergeable). Whoever adds .github/workflows/ removes it in the same change, or
+# the gate stops waiting for that CI.
+no_ci: true

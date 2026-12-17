@@ -1,0 +1,2 @@
+# Bash chokes on CRLF; keep every checkout LF whatever core.autocrlf says.
+* text=auto eol=lf

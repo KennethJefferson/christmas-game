@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+
+# temp working files (permanent/ is production and IS committed)
+__files.ccg/__temp/*
+!__files.ccg/__temp/.gitkeep
+__files.pi/__temp/*
+!__files.pi/__temp/.gitkeep
+__files.opencode/__temp/*
+!__files.opencode/__temp/.gitkeep
+__sandboxes/*
+!__sandboxes/.gitkeep
+
+# crew workers' isolated copies of this repository (disposable, see treehouse.toml)
+.treehouse/
+
+# crew records the workbench's first mate copies in after each task. They travel with
+# this folder when it is moved or copied; they are not committed, so a landing never
+# finds the working tree changed by them
+__docs/crew/

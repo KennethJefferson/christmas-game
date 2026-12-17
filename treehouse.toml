@@ -1,0 +1,6 @@
+# Crew workers' isolated copies of this repository live IN this folder, under
+# .treehouse/ (ignored by git), so nothing of this project sits anywhere else.
+# The pool is disposable: after moving this folder, delete .treehouse/ (git worktree
+# links are absolute) and run `git worktree prune`; the next worker rebuilds it.
+max_trees = 16
+root = "."
