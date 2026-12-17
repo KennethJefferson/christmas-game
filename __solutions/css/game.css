@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #111635;
+  color: #fff8e8;
+  font:
+    bold min(1.9vw, 3.38vh) "Trebuchet MS",
+    Arial,
+    sans-serif;
+  user-select: none;
+}
+canvas,
+main {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+}
+main {
+  width: min(100vw, 177.778vh);
+  height: min(56.25vw, 100vh);
+  pointer-events: none;
+  text-align: center;
+  text-shadow: 0 0.14em #171331;
+}
+button,
+.badge,
+#run,
+footer,
+#bag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #141638ed;
+  border: 0.1em solid #686395;
+  border-radius: 0.48em;
+  box-shadow: 0 0.16em #100d2e;
+  gap: 0.5em;
+}
+[hidden] {
+  display: none !important;
+}
+header {
+  display: flex;
+  gap: 0.5em;
+  margin: 1.2em;
+  align-items: center;
+  font:
+    bold 0.87em Consolas,
+    monospace;
+}
+.badge,
+#run,
+button {
+  height: 2.35em;
+  padding: 0 0.75em;
+}
+.badge {
+  margin-right: auto;
+  letter-spacing: 0.04em;
+}
+b,
+#clock {
+  color: #ffda60;
+}
+#run {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 1.2em;
+}
+#life {
+  color: #ff6579;
+  white-space: pre;
+}
+svg {
+  width: 1.25em;
+  height: 1.25em;
+  fill: currentColor;
+}
+.badge svg {
+  color: #ffda60;
+}
+button {
+  position: relative;
+  color: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+  font: inherit;
+  padding: 0 0.5em;
+}
+button[aria-pressed="false"] {
+  color: #ada7cb;
+}
+button[aria-pressed="false"]:after {
+  content: "";
+  position: absolute;
+  background: #ff7278;
+  width: 80%;
+  height: 0.14em;
+  transform: rotate(-45deg);
+  box-shadow: 0 0 0 0.08em #121231;
+}
+button:hover,
+button:focus-visible {
+  filter: brightness(1.18);
+  border-color: white;
+}
+button:active {
+  transform: translateY(0.15em);
+}
+h1 {
+  position: absolute;
+  clip-path: inset(100%);
+}
+section,
+footer,
+#bag {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+#intro {
+  top: 61%;
+}
+p {
+  margin: 0 0 0.85em;
+  text-shadow:
+    0 0.12em #181131,
+    0 0 0.35em #100429,
+    0 0 0.6em #100429;
+}
+.primary {
+  margin: auto;
+  background: #ff4357;
+  color: white;
+  border: 0.12em solid #fff3bc;
+  border-radius: 0.42em;
+  box-shadow:
+    0 0.19em #af2049,
+    0 0.31em #241337,
+    inset 0 0.11em #ff8890;
+  font:
+    1000 1.3em Arial,
+    sans-serif;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0.085em #b92246;
+  padding: 0 1.4em;
+  height: 2.1em;
+}
+small,
+kbd {
+  font:
+    bold 0.55em Consolas,
+    monospace;
+  background: #66153866;
+  border: 0.1em solid #ffffff99;
+  border-radius: 0.28em;
+  padding: 0.15em 0.35em;
+}
+footer {
+  bottom: 3.5%;
+  padding: 0.62em 1.1em;
+  font-size: 0.81em;
+  gap: 1.5em;
+}
+kbd {
+  font-size: 1em;
+  background: #38395e;
+}
+#bag {
+  bottom: 13%;
+  padding: 0.4em 0.9em;
+  color: #ffdc63;
+}
+#panel {
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1.5em 2em;
+  background: #151435f7;
+  border: 0.16em solid #9789ce;
+  border-radius: 1em;
+  box-shadow: 0 0.4em #120f31;
+}
+h2 {
+  margin: 0 0 0.4em;
+  color: #ffdc63;
+  font:
+    bold 2em Consolas,
+    monospace;
+}
+#hint {
+  margin: 1.25em 0 0;
+  font-size: 0.82em;
+}
+#stats {
+  white-space: pre;
+  line-height: 1.6;
+}

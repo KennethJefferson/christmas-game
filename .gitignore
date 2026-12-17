@@ -21,3 +21,6 @@ __sandboxes/*
 # this folder when it is moved or copied; they are not committed, so a landing never
 # finds the working tree changed by them
 __docs/crew/
+
+# Codex local browser checks and screenshots
+__files.codex/__temp/

@@ -20,3 +20,6 @@ live; none of those belong in this folder.
 
 <!-- Append settled decisions with dates. Not open questions — those stay in conversation
      until they settle. -->
+
+- 2026-12-17. Sleigh Shift is a three lane Christmas flight. Santa can deliver at any time. Coal destroys undelivered gifts, so each extra gift puts more points at risk.
+- 2026-12-17. Draw original pixel art on Canvas and synthesize audio on demand. Keep classic scripts under one window.Sleigh namespace for direct offline play.

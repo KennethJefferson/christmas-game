@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sleigh Shift</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <script defer src="js/art.js"></script>
+    <script defer src="js/audio.js"></script>
+    <script defer src="js/game.js"></script>
+  </head>
+  <body>
+    <canvas
+      aria-label="Santa flies through three lanes above a snowy village"
+    ></canvas>
+    <main>
+      <header>
+        <div class="badge">
+          <svg viewBox="0 0 16 16" fill="#ffda60">
+            <path
+              d="M4 1h8v1h3v5h-2v2h-2v1H9v2h3v2H4v-2h3v-2H5V9H3V7H1V2h3zm0 3H3v2h1zm8 0v2h1V4z"
+              fill-rule="evenodd"
+            /></svg
+          >BEST <b id="best">0</b>
+        </div>
+        <div id="run" hidden>
+          <strong id="score"></strong><span id="clock"></span
+          ><span id="life"></span>
+        </div>
+        <button id="pause" hidden aria-label="Pause" title="Pause (P)">
+          Ⅱ
+        </button>
+        <button
+          id="music"
+          title="Music (N)"
+          aria-label="Music"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 16 16">
+            <path d="M6 3l8-2v11h-2v2H9v-4h3V5L8 6v7H6v2H2v-4h4z" />
+          </svg>
+        </button>
+        <button
+          id="sound"
+          title="Sound (M)"
+          aria-label="Sound"
+          aria-pressed="true"
+        >
+          <svg viewBox="0 0 16 16">
+            <path
+              d="M1 6h3l4-4v12l-4-4H1zm9-1h2v6h-2zm2-3h2v2h1v8h-1v2h-2v-2h1V4h-1z"
+            />
+          </svg>
+        </button>
+      </header>
+      <section id="intro">
+        <h1>Sleigh Shift</h1>
+        <p>Catch gifts. Dodge coal. Deliver before midnight!</p>
+        <button class="primary" id="play">PLAY <small>SPACE</small></button>
+      </section>
+      <section id="panel" hidden>
+        <h2></h2>
+        <p id="stats"></p>
+        <button class="primary" id="again"></button>
+        <p id="hint"></p>
+      </section>
+      <div id="bag" hidden></div>
+      <footer>
+        <span><kbd>↑</kbd> <kbd>↓</kbd> Shift lanes</span
+        ><span><kbd>Space</kbd> Deliver</span><span><kbd>P</kbd> Pause</span>
+      </footer>
+    </main>
+  </body>
+</html>
