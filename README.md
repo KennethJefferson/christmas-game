@@ -4,6 +4,10 @@ Santa's presents are loose over the village. You have 60 seconds to catch them. 
 
 ## How to Play
 
+Play online via GitHub Pages: https://kennethjefferson.github.io/christmas-game/
+
+Or play offline:
+
 1. Download and unzip the repository, or clone it.
 2. Double-click [__solutions/index.html](__solutions/index.html) to open it in a modern desktop browser. Keep the css and js folders beside it. The game runs offline with no server, installation or build tools.
 3. Press Space to launch. Stay in the middle for the first present.
